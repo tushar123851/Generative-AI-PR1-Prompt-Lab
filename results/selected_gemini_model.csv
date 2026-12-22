@@ -1,0 +1,2 @@
+Selected Model,Project,Purpose,Reason,Input Tokens,Output Tokens,Latency Seconds,Date Checked
+gemini-3.5-flash-lite,Gemini Prompt Lab,Airline sentiment classification and prompt experiments,Successfully generated a response with low latency,19,396,2.92,2026-12-21

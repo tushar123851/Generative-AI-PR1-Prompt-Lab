@@ -1,0 +1,4 @@
+test_id,test_name,input,expected_output
+1,Normal positive numbers,"[10, 20, 30]",20.0
+2,Empty list,[],0
+3,Negative numbers,"[-10, -20, -30]",-20.0

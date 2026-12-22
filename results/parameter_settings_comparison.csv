@@ -1,0 +1,7 @@
+Parameter,Purpose,Tested Values
+Temperature,Controls randomness,"0, 0.3, 0.7, 1.0, 1.5"
+Top-P,Controls cumulative probability sampling,"0.1, 0.3, 0.5, 0.8, 1.0"
+Top-K,Limits candidate next tokens,"1, 10, 20, 40, 64"
+Seed,Tests repeatability,42
+Max Output Tokens,Limits generated output length,"10, 100"
+Stop Sequence,Stops generation at a specified sequence,END

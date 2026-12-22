@@ -1,0 +1,7 @@
+Dimension,Description,Gemini Prompt Lab Example
+Capability,Tasks an AI system can perform,Text generation and classification
+Intelligence,Ability to understand and solve problems,Understanding airline customer feedback
+Autonomy,Level of independent operation,Responding to user prompts
+Modality,Types of data the system can process,Text input and text output
+Interaction,Communication with users and systems,Streamlit chat interface
+Adaptability,Ability to handle different situations,Different prompting techniques

@@ -1,0 +1,2 @@
+technique,total_tweets,valid_predictions,accuracy,macro_f1,invalid_percentage,average_latency_seconds,average_tokens
+improved_zero_shot,30,30,0.6666666666666666,0.6447143499775079,0.0,2.4946666666666664,183.7

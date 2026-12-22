@@ -1,0 +1,4 @@
+experiment,model,prompt,status,input_tokens,output_tokens,total_tokens,latency_seconds
+First Gemini API Call,gemini-3.5-flash-lite,"Explain Generative AI in simple words.
+
+Give three real-world examples.",Success,19,396,415,2.92

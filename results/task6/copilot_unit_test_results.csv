@@ -1,0 +1,4 @@
+test_name,expected_output,actual_output,status
+Normal positive numbers,20.0,20.0,PASS
+Empty list,0.0,0.0,PASS
+Negative numbers,-20.0,-20.0,PASS

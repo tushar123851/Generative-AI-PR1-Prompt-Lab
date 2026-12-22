@@ -1,0 +1,62 @@
+Model,Response,Input Tokens,Output Tokens,Total Tokens,Latency (seconds),Status,Error
+gemini-3.5-flash-lite,"Here is a simple explanation of the differences between Artificial Intelligence, Machine Learning, and Generative AI.
+
+---
+
+### 1. Simple Definitions
+
+*   **Artificial Intelligence (AI):** The broad science of making machines smart enough to copy human thinking and solve problems.
+*   **Machine Learning (ML):** A specific part of AI where computers learn from data and practice to get better at tasks, without being explicitly programmed for every step.
+*   **Generative AI (GenAI):** An advanced branch of Machine Learning that doesn't just analyze data, but **creates entirely new things** (like text, images, or music) based on what it has learned.
+
+---
+
+### 2. Real-World Examples
+
+*   **AI Example:** **GPS Navigation (like Google Maps).** It uses AI logic to calculate the fastest route, predict traffic, and find detours.
+*   **ML Example:** **Netflix or Spotify Recommendations.** The system learns your viewing or listening habits over time and predicts what movies or songs you will like next.
+*   **GenAI Example:** **ChatGPT or Midjourney.** You type a prompt, and the AI generates a brand-new response, essay, or digital painting that never existed before.
+
+---
+
+### 3. Short Comparison
+
+Think of it like a set of Russian nesting dolls:
+
+*   **AI** is the largest outer doll. It is the general concept of smart machines.
+*   **Machine Learning** is the doll inside AI. It is the specific method of teaching computers using data.
+*   **Generative AI** is the smallest doll inside ML. It takes that learning a step further to **create** original content. 
+
+In short: **AI** enables machines to think; **ML** allows them to learn from experience; and **GenAI** empowers them to create.",61,386,447,3.18,Success,
+gemini-3.1-flash-lite,"Here is a simple breakdown of the differences between these three concepts.
+
+---
+
+### 1. Simple Definitions
+
+*   **Artificial Intelligence (AI):** This is the ""big picture."" It is the general concept of machines or computer programs acting in a way that mimics human intelligence, like problem-solving, planning, or understanding language.
+*   **Machine Learning (ML):** This is a specific part of AI. Instead of a human programmer writing strict rules for a computer to follow, the computer ""learns"" from patterns in data to make its own predictions or decisions.
+*   **Generative AI:** This is a newer type of AI that can create something *new*. It uses what it has learned to produce original content, such as text, images, music, or code.
+
+---
+
+### 2. Real-World Examples
+
+*   **AI:** A **Chess-playing computer program**. It uses logic to evaluate moves and make decisions to win the game, imitating a human player.
+*   **Machine Learning:** **Netflix or YouTube recommendations**. The system analyzes your past viewing habits (data) to predict what you might want to watch next.
+*   **Generative AI:** **ChatGPT**. You give it a prompt, and it generates a unique, original essay, poem, or email that didn't exist before you asked for it.
+
+---
+
+### 3. A Short Comparison
+
+Think of them like a set of nesting dolls:
+
+*   **AI** is the largest category—any machine that shows ""smart"" behavior.
+*   **Machine Learning** is a layer inside AI—it is how the machine gets ""smarter"" by looking at data.
+*   **Generative AI** is a specialized layer inside Machine Learning—it uses the patterns it learned from data to *create* new things rather than just sorting or predicting existing things.
+
+**In summary:**
+*   **AI** is the **goal** (making machines smart).
+*   **Machine Learning** is the **method** (learning from data).
+*   **Generative AI** is the **result** (creating new content).",61,446,507,2.06,Success,

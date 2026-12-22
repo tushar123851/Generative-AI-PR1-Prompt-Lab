@@ -1,0 +1,4 @@
+Experiment,Technique,Prompt,Model,Observation
+Experiment 1,General Prompt,Explain Generative AI in simple words with three examples.,Record the model used,Record your actual result
+Experiment 2,Sentiment Classification,"Classify this airline review as positive, negative or neutral: The flight was delayed and the staff was unhelpful.",Record the model used,Record your actual result
+Experiment 3,Structured Output,Return JSON with keys sentiment and reason for this review: The flight was delayed and the staff was unhelpful.,Record the model used,Record your actual result

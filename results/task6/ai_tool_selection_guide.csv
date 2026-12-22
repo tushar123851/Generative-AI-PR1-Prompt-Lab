@@ -1,0 +1,9 @@
+tool,best_for,limitations
+ChatGPT,"General assistance, coding, explanations",Verify important facts and generated code.
+Gemini,Multimodal tasks and Google ecosystem,Capabilities vary by model.
+Claude,"Writing, coding, long-document analysis",Features depend on available plan.
+GitHub Copilot,Code completion and programming,Generated code requires testing.
+NotebookLM,Source-based research and summaries,Answers depend on uploaded sources.
+Quadratic AI,Spreadsheet analysis and data workflows,Verify calculations and charts.
+Text2SQL.ai,Natural language to SQL,Execute and verify generated SQL.
+Meta AI / Grok,General conversational assistance,Verify factual accuracy.

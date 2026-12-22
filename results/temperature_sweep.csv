@@ -1,0 +1,6 @@
+parameter,parameter_value,response,predicted_sentiment,latency_seconds,total_tokens,status,error
+temperature,0.0,negative,negative,1.267,85,Success,
+temperature,0.3,negative,negative,4.7,85,Success,
+temperature,0.7,negative,negative,3.148,85,Success,
+temperature,1.0,negative,negative,3.658,85,Success,
+temperature,1.5,negative,negative,5.402,85,Success,

@@ -1,0 +1,25 @@
+assistant,prompt,score,observation
+ChatGPT,Prompt 1 - Explanation,4,Random sample evaluation
+ChatGPT,Prompt 2 - Coding,1,Random sample evaluation
+ChatGPT,Prompt 3 - Data Analysis,1,Random sample evaluation
+ChatGPT,Prompt 4 - Reasoning,2,Random sample evaluation
+Gemini,Prompt 1 - Explanation,1,Random sample evaluation
+Gemini,Prompt 2 - Coding,5,Random sample evaluation
+Gemini,Prompt 3 - Data Analysis,2,Random sample evaluation
+Gemini,Prompt 4 - Reasoning,2,Random sample evaluation
+Claude,Prompt 1 - Explanation,1,Random sample evaluation
+Claude,Prompt 2 - Coding,5,Random sample evaluation
+Claude,Prompt 3 - Data Analysis,4,Random sample evaluation
+Claude,Prompt 4 - Reasoning,4,Random sample evaluation
+Copilot,Prompt 1 - Explanation,5,Random sample evaluation
+Copilot,Prompt 2 - Coding,1,Random sample evaluation
+Copilot,Prompt 3 - Data Analysis,1,Random sample evaluation
+Copilot,Prompt 4 - Reasoning,1,Random sample evaluation
+Meta AI,Prompt 1 - Explanation,2,Random sample evaluation
+Meta AI,Prompt 2 - Coding,4,Random sample evaluation
+Meta AI,Prompt 3 - Data Analysis,2,Random sample evaluation
+Meta AI,Prompt 4 - Reasoning,4,Random sample evaluation
+Grok,Prompt 1 - Explanation,2,Random sample evaluation
+Grok,Prompt 2 - Coding,4,Random sample evaluation
+Grok,Prompt 3 - Data Analysis,5,Random sample evaluation
+Grok,Prompt 4 - Reasoning,1,Random sample evaluation

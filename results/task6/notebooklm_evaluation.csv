@@ -1,0 +1,4 @@
+question,answer_summary,citation_verified,score,observation
+Explain the objective and methodology of this project.,The project compares prompting techniques and model parameters using Gemini for airline sentiment analysis.,Yes,3,Average answer with some missing details.
+What are the five prompting techniques used?,"The five techniques are zero-shot, one-shot, few-shot, role-based, and structured prompting.",Yes,5,Answer needs more explanation.
+What are the limitations of using 30 tweets?,Thirty tweets provide a small sample and may not represent the overall airline customer population.,Yes,5,Average answer with some missing details.

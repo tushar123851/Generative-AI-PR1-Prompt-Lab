@@ -1,0 +1,46 @@
+
+TITLE: Generative AI Prompt Lab - PR1
+
+PROJECT OVERVIEW
+This project explores how different prompting techniques affect
+the quality of responses from a Generative AI model.
+
+OBJECTIVE
+The objective is to compare zero-shot, one-shot, few-shot,
+role-based, and structured prompting techniques.
+
+DATASET
+The project uses a sample of 30 tweets from the US Airline
+Sentiment dataset. The sample contains 10 positive, 10 negative,
+and 10 neutral tweets.
+
+PROMPTING TECHNIQUES
+1. Zero-shot prompting: The model receives a task without examples.
+2. One-shot prompting: The model receives one example.
+3. Few-shot prompting: The model receives multiple examples.
+4. Role-based prompting: The model is assigned a specific role.
+5. Structured prompting: The model is asked to return structured JSON.
+
+EVALUATION METRICS
+The project evaluates accuracy, macro F1-score, invalid response
+percentage, input tokens, output tokens, and response latency.
+
+PARAMETER EXPERIMENTS
+The project studies temperature, top-P, top-K, maximum output tokens,
+stop sequences, and repeatability.
+
+APPLICATION
+The final application is a Streamlit Prompt Lab with:
+- Playground
+- Tweet Classifier
+- Feedback Dashboard
+- About
+
+IMPORTANT LIMITATIONS
+A small sample of 30 tweets is useful for a practical demonstration,
+but it is not sufficient to make broad claims about all airline
+customer sentiment.
+
+CONCLUSION
+The project demonstrates how prompt design and model parameters
+can influence Generative AI output quality and consistency.

@@ -1,0 +1,6 @@
+Experiment,Model,Input Type,Image,Status,Latency Seconds,Response
+Image Understanding,gemini-3.5-flash-lite,Text + Image,sample_image.jpg,Success,5.9,"1. **Main objects visible:** The image shows a screenshot of the Windows Device Manager list, displaying various hardware categories such as ""Print queues"", ""Processors"", ""Security devices"", ""System devices"", and an expanded ""Universal Serial Bus controllers"" section.
+
+2. **Colours and visual details:** The background is white with black text. There are small icons next to each category and device name, including blue computer screens, green circuits, grey printers, yellow keys, and grey USB plugs. The ""Universal Serial Bus controllers"" line is highlighted in light blue, indicating it has been selected with a mouse cursor.
+
+3. **What is happening in the image:** The user is viewing or interacting with the Device Manager on a Windows operating system, with the USB controllers section expanded to show specific USB components like the Intel USB 3.0 eXtensible Host Controller, a USB Composite Device, and a USB Root Hub."

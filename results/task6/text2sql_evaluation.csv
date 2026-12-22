@@ -1,0 +1,6 @@
+question,generated_sql,score,observation
+Show all customers.,,1,SQL query is easy to understand.
+Find total orders by each customer.,,1,The output matches the expected result.
+Calculate total revenue by product.,,4,Query uses appropriate JOIN operations.
+Find customers from Surat.,,1,The output matches the expected result.
+Find the product with the highest revenue.,,2,Query provides useful business information.

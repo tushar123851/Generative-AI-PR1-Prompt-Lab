@@ -1,0 +1,6 @@
+{
+    "Prompt 1 - Explanation": "\n    Explain the difference between Artificial Intelligence,\n    Machine Learning, Deep Learning and Generative AI.\n    Give one real-world example of each.\n    ",
+    "Prompt 2 - Coding": "\n    Write a Python function to calculate the average of a list\n    of numbers. Handle an empty list safely.\n    Include an explanation.\n    ",
+    "Prompt 3 - Data Analysis": "\n    A company has monthly sales of 10000, 15000, 12000,\n    18000 and 20000. Calculate total sales, average sales\n    and identify the highest sales month.\n    ",
+    "Prompt 4 - Reasoning": "\n    A customer complains about a delayed airline flight.\n    Write a professional customer-support response that\n    acknowledges the problem and offers helpful next steps.\n    "
+}

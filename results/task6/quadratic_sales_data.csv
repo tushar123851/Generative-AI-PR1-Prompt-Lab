@@ -1,0 +1,9 @@
+month,product,units_sold,unit_price,region,total_sales
+January,Laptop,12,50000,West,600000
+February,Mobile,20,20000,North,400000
+March,Tablet,15,15000,South,225000
+April,Laptop,18,50000,East,900000
+May,Mobile,25,20000,West,500000
+June,Tablet,14,15000,North,210000
+July,Laptop,22,50000,South,1100000
+August,Mobile,30,20000,East,600000

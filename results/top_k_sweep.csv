@@ -1,0 +1,6 @@
+parameter,parameter_value,response,predicted_sentiment,latency_seconds,total_tokens,status,error
+top_k,1,negative,negative,1.385,85,Success,
+top_k,10,negative,negative,5.695,85,Success,
+top_k,20,negative,negative,3.243,85,Success,
+top_k,40,negative,negative,1.16,85,Success,
+top_k,64,negative,negative,5.766,85,Success,

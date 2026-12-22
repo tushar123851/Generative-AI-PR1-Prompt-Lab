@@ -1,0 +1,12 @@
+{
+    "temperature_observation": "",
+    "top_p_observation": "",
+    "top_k_observation": "",
+    "diversity_observation": "",
+    "jaccard_observation": "",
+    "consistency_observation": "",
+    "seed_observation": "",
+    "max_tokens_observation": "",
+    "stop_sequence_observation": "",
+    "rejected_parameters_observation": ""
+}

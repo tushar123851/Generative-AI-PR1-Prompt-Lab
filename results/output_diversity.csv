@@ -1,0 +1,4 @@
+parameter,total_outputs,unique_outputs,unique_percentage
+temperature,5,1,20.0
+top_k,5,1,20.0
+top_p,5,1,20.0
