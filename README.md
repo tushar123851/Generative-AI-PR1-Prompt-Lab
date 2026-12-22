@@ -64,17 +64,17 @@ The Streamlit application is organised into four tabs:
 
 ### Screenshots
 
-Add your latest screenshots to the repository's `screenshots/` folder using these filenames. The first image below uses the screenshot already included in this repository.
+The following four screenshots show the main pages of the Streamlit application. Keep all image files inside the repository's `screenshots/` folder.
 
 | Prompt Lab | Tweet Classifier |
 |---|---|
-| ![Prompt Lab screenshot](screenshots/task1_gemini_prompt_lab.png) | Add `screenshots/tweet_classifier.png` |
+| ![Prompt Lab screenshot](screenshots/lab.png) | ![Tweet Classifier screenshot](screenshots/tweet_classifier.png) |
 
 | Feedback Dashboard | About |
 |---|---|
-| Add `screenshots/feedback_dashboard.png` | Add `screenshots/about_project.png` |
+| ![Feedback Dashboard screenshot](screenshots/feedback_dashboard.png) | ![About project screenshot](screenshots/about_project.png) |
 
-To display all four previews, save the corresponding screenshots in `screenshots/` with the filenames shown above, then commit and push them.
+Make sure the four image files exist at these exact paths. Then commit and push the screenshots along with this README so GitHub can display them.
 
 ## 🛠️ Technology Stack
 
