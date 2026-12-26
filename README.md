@@ -51,15 +51,19 @@ The project uses the **Google Gemini API** and a **Streamlit** interface. It bri
 
 ---
 
+
 <div align="center">
 
-## 🎬 Project Video & Demonstration
+## 🎬 Watch My Project Demonstration
 
-[![Watch Project Video](https://img.shields.io/badge/GOOGLE_DRIVE-WATCH_PROJECT_VIDEO-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1bUmhUhs6D-lF7bOWpL7P7SJf7DrZbRoN/view?usp=sharing)
+<a href="https://drive.google.com/file/d/1bUmhUhs6D-lF7bOWpL7P7SJf7DrZbRoN/view?usp=sharing">
+  <img src="https://img.shields.io/badge/▶%20WATCH%20PROJECT%20VIDEO-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Watch Project Video" />
+</a>
 
-**Click the button above to watch my Generative AI PR1 project demonstration!**
+**Click the button above to watch my Generative AI PR1 project!**
 
 </div>
+
 
 ---
 
