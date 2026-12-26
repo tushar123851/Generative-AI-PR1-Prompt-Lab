@@ -38,6 +38,8 @@ The project uses the **Google Gemini API** and a **Streamlit** interface. It bri
 
 </div>
 
+---
+
 ### 🎯 Project Objectives
 
 - Understand and compare different prompt engineering techniques.
@@ -46,6 +48,20 @@ The project uses the **Google Gemini API** and a **Streamlit** interface. It bri
 - Build an interactive Generative AI application using Streamlit.
 - Classify airline tweets by sentiment.
 - Collect and analyze user feedback.
+
+---
+
+<div align="center">
+
+## 🎬 Project Video & Demonstration
+
+[![Watch Project Video](https://img.shields.io/badge/GOOGLE_DRIVE-WATCH_PROJECT_VIDEO-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1bUmhUhs6D-lF7bOWpL7P7SJf7DrZbRoN/view?usp=sharing)
+
+**Click the button above to watch my Generative AI PR1 project demonstration!**
+
+</div>
+
+---
 
 ## 🚀 Application Features
 
